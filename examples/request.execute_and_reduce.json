@@ -1,0 +1,16 @@
+{
+  "action": "execute_and_reduce",
+  "execute": {
+    "argv": ["bash", "-lc", "printf 'hello\\nworld\\n'"],
+    "cwd": ".",
+    "env": {
+      "PATH": "/usr/bin:/bin"
+    }
+  },
+  "reduce": {
+    "raw_command": "printf 'hello\\nworld\\n'",
+    "requested_mode": "auto",
+    "display_mode": "summary",
+    "run_id": 1
+  }
+}
